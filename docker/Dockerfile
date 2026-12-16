@@ -5,7 +5,7 @@
 # tags were tampered with in March 2026). Update pins with scripts/update-tools.sh.
 # The base image comes from Google's Docker Hub mirror: the same image (same digest), without
 # Docker Hub's unauthenticated pull limit, which shared CI runners hit (docs/decisions/0006).
-FROM mirror.gcr.io/library/python:3.13-slim@sha256:7c61056e61ac89e852de05f3dc6fa51a6dd2181797bceed46aa725dd7cb2cd3b
+FROM mirror.gcr.io/library/python:3.14-slim@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
 
 ARG TARGETARCH
 ARG GITLEAKS_VERSION=8.30.1
